@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Akshitha's Personal Page</title>
+</head>
+<body>
+<img src="https://uploads.onecompiler.io/43spekrfy/43spem7xt/Akshitha%20photo.jpg" alt="Akshitha's Photo" width="200">
+
+<h1>Hi, my name is Buchireddygari Akshitha</h1>
+
+<h2>Fun facts about me</h2>
+<ul>
+<li>I'm 24 years old</li>
+<li>I live in India</li>
+<li>I'm a graduate student</li>
+</ul>
+
+<p>
+Please connect with me on
+<a href="http://linkedin.com/in/buchireddygari-akshitha-681042231 " target="_blank">LinkedIn here</a>
+</p>
+
+<input type="email" placeholder="buchireddyakshitha@gmail.com">
+<button>Join Newsletter</button>
+</body>
+</html>
